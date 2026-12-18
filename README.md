@@ -52,7 +52,16 @@ The Dorling cartogram represents countries as circles. The size of each circle r
 
 ## Figures
 
-- `figures/q1_remittances_2023_equal_earth.svg`
-- `figures/q2_mercator_vs_equal_earth.svg`
-- `figures/q3_change_2013_2023_equal_earth.svg`
-- `figures/bonus_dorling_2023.svg`
+## Figures
+
+### Figure 1: Remittances as a Percentage of GDP (2023)
+![Figure 1](figures/q1_remittances_2023_equal_earth.svg)
+
+### Figure 2: Mercator vs Equal Earth Projection
+![Figure 2](figures/q2_mercator_vs_equal_earth.svg)
+
+### Figure 3: Change in Remittances (2013–2023)
+![Figure 3](figures/q3_change_2013_2023_equal_earth.svg)
+
+### Bonus: Dorling Cartogram (2023)
+![Bonus Figure](figures/bonus_dorling_2023.svg)
