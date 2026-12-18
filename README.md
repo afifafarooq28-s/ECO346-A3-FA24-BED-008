@@ -34,9 +34,19 @@ ISO_A3_EH was the best matching key because it matched the highest number of map
 
 Armenia has a 2023 remittance value of 6.3962% of GDP and is successfully matched to a map unit.
 
-**Q2.1:**
 
-The continent area-share comparison for Web Mercator and Equal Earth is printed in the notebook/script output. The code calculates these shares but does not save a `results.json` file.
+### Q2.1: Continent Area Share Comparison
+
+The table below compares the percentage of total world area occupied by each continent under Web Mercator and Equal Earth projections.
+
+| Continent | Web Mercator (%) | Equal Earth (%) |
+|---|---:|---:|
+| Africa | [value] | [value] |
+| Asia | [value] | [value] |
+| Europe | [value] | [value] |
+| North America | [value] | [value] |
+| Oceania | [value] | [value] |
+| South America | [value] | [value] |
 
 **Q2.3:**
 
@@ -50,7 +60,6 @@ The map shows the change in remittances received as a percentage of GDP between 
 
 The Dorling cartogram represents countries as circles. The size of each circle represents the country's 2023 population, while its colour represents remittances received as a percentage of GDP. Larger circles therefore represent more populated countries, and the colour scale makes it possible to compare remittance levels. This gives another way to view the data by showing population and remittances together.
 
-## Figures
 
 ## Figures
 
