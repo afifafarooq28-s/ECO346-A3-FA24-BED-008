@@ -49,7 +49,6 @@ The following table compares each continent's share of total world area under We
 | Seven seas (open ocean) | 0.0 | 0.0 |
 | South America | 6.4 | 13.2 |
 
-**Q2.3:**
 
 **Q2.3:**
 
