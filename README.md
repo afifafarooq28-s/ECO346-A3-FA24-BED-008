@@ -37,20 +37,23 @@ Armenia has a 2023 remittance value of 6.3962% of GDP and is successfully matche
 
 ### Q2.1: Continent Area Share Comparison
 
-The table below compares the percentage of total world area occupied by each continent under Web Mercator and Equal Earth projections.
+The following table compares each continent's share of total world area under Web Mercator and Equal Earth projections.
 
 | Continent | Web Mercator (%) | Equal Earth (%) |
 |---|---:|---:|
-| Africa | [value] | [value] |
-| Asia | [value] | [value] |
-| Europe | [value] | [value] |
-| North America | [value] | [value] |
-| Oceania | [value] | [value] |
-| South America | [value] | [value] |
+| Africa | 10.2 | 22.2 |
+| Asia | 14.4 | 23.1 |
+| Europe | 31.1 | 17.1 |
+| North America | 34.6 | 18.1 |
+| Oceania | 3.3 | 6.3 |
+| Seven seas (open ocean) | 0.0 | 0.0 |
+| South America | 6.4 | 13.2 |
 
 **Q2.3:**
 
-Web Mercator makes areas farther from the equator appear larger than they really are, which can give a misleading impression when comparing continent sizes. Equal Earth represents relative areas more fairly. The two maps show that the choice of projection affects how geographical information is presented and interpreted, especially when viewers compare the apparent sizes of different regions.
+**Q2.3:**
+
+Web Mercator exaggerates the area of regions farther from the equator. Africa appears to occupy 10.2% of the total area under Web Mercator compared with 22.2% under Equal Earth. Similarly, Europe's share decreases from 31.1% to 17.1%. This shows how Web Mercator distorts the relative sizes of continents. Equal Earth is more suitable for a choropleth because it represents relative areas more accurately.
 
 **Q3.3:**
 
